@@ -1,0 +1,61 @@
+{
+  "app_info": {
+    "name": "Test Application",
+    "version": "1.0.0",
+    "description": "Testing application functionality with various data types",
+    "environment": "development"
+  },
+  "database_config": {
+    "host": "localhost",
+    "port": 5432,
+    "database_name": "test_db",
+    "username": "admin",
+    "password": "super_secret_password_123",
+    "ssl_enabled": true
+  },
+  "api_credentials": {
+    "api_key": "sk-test-1234567890abcdef",
+    "secret_key": "secret_key_abcdef123456789",
+    "client_id": "client_123456",
+    "client_secret": "very_secret_client_key_xyz789"
+  },
+  "third_party_services": {
+    "stripe": {
+      "publishable_key": "pk_test_51234567890abcdef",
+      "secret_key": "sk_test_51234567890abcdef"
+    },
+    "aws": {
+      "access_key_id": "AKIAIOSFODNN7EXAMPLE",
+      "secret_access_key": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+      "region": "us-west-2"
+    }
+  },
+  "normal_settings": {
+    "max_connections": 100,
+    "timeout_seconds": 30,
+    "debug_mode": true,
+    "log_level": "info",
+    "features": [
+      "authentication",
+      "logging",
+      "monitoring",
+      "caching"
+    ]
+  },
+  "user_data": {
+    "sample_users": [
+      {
+        "id": 1,
+        "name": "John Doe",
+        "email": "john.doe@example.com",
+        "role": "admin"
+      },
+      {
+        "id": 2,
+        "name": "Jane Smith",
+        "email": "jane.smith@example.com",
+        "role": "user"
+      }
+    ]
+  }
+}
